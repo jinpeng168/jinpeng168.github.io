@@ -1,0 +1,666 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Publications | Peng Jin</title>
+  <meta name="description" content="Selected publications of Peng Jin.">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <div class="page-container">
+    <header class="site-header">
+      <div class="profile-row">
+        <div class="profile-card">
+          <img class="profile-photo" src="assets/avatar.jpg" alt="Portrait of Peng Jin">
+          <h3 class="profile-name">Peng Jin</h3>
+          <p class="profile-subtitle">Professor, Leshan Normal University</p>
+          <p class="profile-meta">Email: <a href="mailto:jandp@pku.edu.cn">jandp@pku.edu.cn</a></p>
+        </div>
+      </div>
+
+      <nav aria-label="Primary navigation">
+        <ul class="site-nav">
+          <li><a href="index.html">Homepage</a></li>
+          <li><a href="publication.html" class="active">Publications</a></li>
+          <li><a href="projects.html">Projects &amp; Patents</a></li>
+          <li><a href="teaching.html">Teaching</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main class="content">
+      <section class="filter-section" aria-label="Filter publications by topic">
+        <h3 class="filter-heading">By topics:</h3>
+        <div class="topic-filters">
+          <button type="button" class="topic-btn active" data-topic="all" aria-pressed="true">Show All</button>
+          <button type="button" class="topic-btn" data-topic="t1" aria-pressed="false">Sign Language</button>
+          <button type="button" class="topic-btn" data-topic="t2" aria-pressed="false">LLMs &amp; Text Generation</button>
+          <button type="button" class="topic-btn" data-topic="t3" aria-pressed="false">RAG &amp; Knowledge Graphs</button>
+          <button type="button" class="topic-btn" data-topic="t4" aria-pressed="false">Lexical Semantics &amp; WSD</button>
+          <button type="button" class="topic-btn" data-topic="t5" aria-pressed="false">Text Classification</button>
+          <button type="button" class="topic-btn" data-topic="t6" aria-pressed="false">Speech &amp; Other ML</button>
+        </div>
+        <p id="pub-count" class="pub-count"></p>
+        <p class="pub-legend"><sup>#</sup> Equal contribution &nbsp;&middot;&nbsp; <sup>*</sup> Corresponding author</p>
+      </section>
+
+      <p id="empty-notice" class="empty-notice is-hidden">No publications match the selected topic.</p>
+
+      <!-- Conference Proceedings (11 papers) -->
+      <section class="pub-category">
+        <h3>Conference Proceedings</h3>
+
+        <div class="pub-year-group">
+          <h4>2025</h4>
+          <ul class="pub-list">
+            <li data-topics="t3 t2">
+              Yifan Zhang, Jinming Zhang, Lingjiao Xu, Yunfei Lu, Yunfei Long, Bing Wang, and <strong>Peng Jin<sup>*</sup></strong>. 2025.
+              <em>Ensuring Context Completeness in Retrieval-Augmented Generation for Knowledge-Intensive Question-Answering.</em>
+              In Proceedings of NLPCC 2025, LNCS Vol. 16104, pp. 159–171.
+              <span class="pub-tier">CCF C</span>
+              <span class="pub-links">
+                <a href="https://doi.org/10.1007/978-981-95-3349-7_13" target="_blank" rel="noopener noreferrer">[DOI]</a>
+                <button type="button" class="bib-toggle" aria-expanded="false" aria-controls="bib-c2025-1">[BIB]</button>
+              </span>
+              <div id="bib-c2025-1" class="bibtex-box">
+                <button type="button" class="bib-copy-btn" data-label="Copy">Copy</button>
+                <code>@inproceedings{zhang2025ensuring,
+  title     = {Ensuring Context Completeness in Retrieval-Augmented Generation for Knowledge-Intensive Question-Answering},
+  author    = {Zhang, Yifan and Zhang, Jinming and Xu, Lingjiao and Lu, Yunfei and Long, Yunfei and Wang, Bing and Jin, Peng},
+  booktitle = {Proceedings of NLPCC},
+  series    = {LNCS},
+  volume    = {16104},
+  pages     = {159--171},
+  year      = {2025},
+  doi       = {10.1007/978-981-95-3349-7_13}
+}</code>
+              </div>
+            </li>
+            <li data-topics="t1">
+              Yuhao Li, Xinyue Chen, Hongkai Li, Bing Wang, Xiaorong Pu, <strong>Peng Jin</strong>, and Yazhou Ren. 2025.
+              <em>VSNet: Focusing on the Linguistic Characteristics of Sign Language.</em>
+              In Proceedings of CVPR 2025.
+              <span class="pub-tier">CCF A</span>
+              <span class="pub-links">
+                <a href="https://openaccess.thecvf.com/content/CVPR2025/papers/Li_VSNet_Focusing_on_the_Linguistic_Characteristics_of_Sign_Language_CVPR_2025_paper.pdf" target="_blank" rel="noopener noreferrer">[PDF]</a>
+                <a href="https://github.com/atinyboy/VSNet" target="_blank" rel="noopener noreferrer">[Code]</a>
+                <button type="button" class="bib-toggle" aria-expanded="false" aria-controls="bib-c2025-2">[BIB]</button>
+              </span>
+              <div id="bib-c2025-2" class="bibtex-box">
+                <button type="button" class="bib-copy-btn" data-label="Copy">Copy</button>
+                <code>@inproceedings{li2025vsnet,
+  title     = {VSNet: Focusing on the Linguistic Characteristics of Sign Language},
+  author    = {Li, Yuhao and Chen, Xinyue and Li, Hongkai and Wang, Bing and Pu, Xiaorong and Jin, Peng and Ren, Yazhou},
+  booktitle = {Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)},
+  year      = {2025}
+}</code>
+              </div>
+            </li>
+            <li data-topics="t2 t6">
+              Yunfei Lu, <strong>Peng Jin</strong>, Yifan Zhang, Lingjiao Xu, Bing Wang, and Xingyuan Chen<sup>*</sup>. 2025.
+              <em>MFTP: Multi-round Feedback for Dynamic Travel Itinerary Optimization.</em>
+              In Proceedings of KSEM 2025, pp. 96–107.
+              <span class="pub-tier">CCF C</span>
+              <span class="pub-links">
+                <a href="https://doi.org/10.1007/978-981-95-3052-6_8" target="_blank" rel="noopener noreferrer">[DOI]</a>
+                <button type="button" class="bib-toggle" aria-expanded="false" aria-controls="bib-c2025-3">[BIB]</button>
+              </span>
+              <div id="bib-c2025-3" class="bibtex-box">
+                <button type="button" class="bib-copy-btn" data-label="Copy">Copy</button>
+                <code>@inproceedings{lu2025mftp,
+  title     = {MFTP: Multi-round Feedback for Dynamic Travel Itinerary Optimization},
+  author    = {Lu, Yunfei and Jin, Peng and Zhang, Yifan and Xu, Lingjiao and Wang, Bing and Chen, Xingyuan},
+  booktitle = {Proceedings of KSEM},
+  pages     = {96--107},
+  year      = {2025},
+  doi       = {10.1007/978-981-95-3052-6_8}
+}</code>
+              </div>
+            </li>
+          </ul>
+        </div>
+
+        <div class="pub-year-group">
+          <h4>2024</h4>
+          <ul class="pub-list">
+            <li data-topics="t6">
+              Kuan Guo, Xingyuan Chen, Yicui Peng, Bing Wang, Weishan Feng, Chunhao Wang, and <strong>Peng Jin<sup>*</sup></strong>. 2024.
+              <em>STD: Using Self-attention Discriminators to Improve Speech Synthesis.</em>
+              In Proceedings of the International Conference on Neural Information Processing (ICONIP 2024), pp. 165–179.
+              <span class="pub-tier">CCF C</span>
+              <span class="pub-links">
+                <a href="https://doi.org/10.1007/978-981-96-6603-4_12" target="_blank" rel="noopener noreferrer">[DOI]</a>
+                <button type="button" class="bib-toggle" aria-expanded="false" aria-controls="bib-c2024-1">[BIB]</button>
+              </span>
+              <div id="bib-c2024-1" class="bibtex-box">
+                <button type="button" class="bib-copy-btn" data-label="Copy">Copy</button>
+                <code>@inproceedings{guo2024std,
+  title     = {STD: Using Self-attention Discriminators to Improve Speech Synthesis},
+  author    = {Guo, Kuan and Chen, Xingyuan and Peng, Yicui and Wang, Bing and Feng, Weishan and Wang, Chunhao and Jin, Peng},
+  booktitle = {Proceedings of the International Conference on Neural Information Processing (ICONIP)},
+  pages     = {165--179},
+  year      = {2024},
+  doi       = {10.1007/978-981-96-6603-4_12}
+}</code>
+              </div>
+            </li>
+            <li data-topics="t2">
+              Lingjiao Xu, Xingyuan Chen, Bing Wang, and <strong>Peng Jin<sup>*</sup></strong>. 2024.
+              <em>Exploring Language Diversity to Improve Neural Text Generation.</em>
+              In Proceedings of the International Conference on Knowledge Science, Engineering and Management (KSEM 2024), LNCS Vol. 14884, pp. 245–254.
+              <span class="pub-tier">CCF C</span>
+              <span class="pub-links">
+                <a href="https://doi.org/10.1007/978-981-97-5489-2_22" target="_blank" rel="noopener noreferrer">[DOI]</a>
+                <button type="button" class="bib-toggle" aria-expanded="false" aria-controls="bib-c2024-2">[BIB]</button>
+              </span>
+              <div id="bib-c2024-2" class="bibtex-box">
+                <button type="button" class="bib-copy-btn" data-label="Copy">Copy</button>
+                <code>@inproceedings{xu2024exploring,
+  title     = {Exploring Language Diversity to Improve Neural Text Generation},
+  author    = {Xu, Lingjiao and Chen, Xingyuan and Wang, Bing and Jin, Peng},
+  booktitle = {Proceedings of KSEM},
+  series    = {LNCS},
+  volume    = {14884},
+  pages     = {245--254},
+  year      = {2024},
+  doi       = {10.1007/978-981-97-5489-2_22}
+}</code>
+              </div>
+            </li>
+            <li data-topics="t3">
+              Jian Liu<sup>#</sup>, Zihe Liu<sup>#</sup>, Xueqiang Lyu, <strong>Peng Jin</strong>, and Jinan Xu. 2024.
+              <em>Towards Multi-Relational Multi-Hop Reasoning over Dense Temporal Knowledge Graphs.</em>
+              In Findings of the Association for Computational Linguistics: ACL 2024, pp. 14367–14378.
+              <span class="pub-tier">CCF A</span>
+              <span class="pub-links">
+                <a href="https://aclanthology.org/2024.findings-acl.853/" target="_blank" rel="noopener noreferrer">[Page]</a>
+                <a href="https://aclanthology.org/2024.findings-acl.853.pdf" target="_blank" rel="noopener noreferrer">[PDF]</a>
+                <button type="button" class="bib-toggle" aria-expanded="false" aria-controls="bib-c2024-3">[BIB]</button>
+              </span>
+              <div id="bib-c2024-3" class="bibtex-box">
+                <button type="button" class="bib-copy-btn" data-label="Copy">Copy</button>
+                <code>@inproceedings{liu2024towards,
+  title     = {Towards Multi-Relational Multi-Hop Reasoning over Dense Temporal Knowledge Graphs},
+  author    = {Liu, Jian and Liu, Zihe and Lyu, Xueqiang and Jin, Peng and Xu, Jinan},
+  booktitle = {Findings of the Association for Computational Linguistics: ACL 2024},
+  pages     = {14367--14378},
+  year      = {2024},
+  url       = {https://aclanthology.org/2024.findings-acl.853/}
+}</code>
+              </div>
+            </li>
+          </ul>
+        </div>
+
+        <div class="pub-year-group">
+          <h4>2023</h4>
+          <ul class="pub-list">
+            <li data-topics="t1 t4">
+              <strong>Peng Jin</strong>, Yi Liu, Xueqiang Lv, and Siyuan Jing. 2023.
+              <em>Design of System for Chinese Sign Language Corpus Construction.</em>
+              In Proceedings of the 19th International Conference on Computational Intelligence and Security (CIS 2023).
+              <span class="pub-links">
+                <a href="https://rpsonline.com.sg/proceedings/cis2023/html/P205.html" target="_blank" rel="noopener noreferrer">[Page]</a>
+                <button type="button" class="bib-toggle" aria-expanded="false" aria-controls="bib-c2023-1">[BIB]</button>
+              </span>
+              <div id="bib-c2023-1" class="bibtex-box">
+                <button type="button" class="bib-copy-btn" data-label="Copy">Copy</button>
+                <code>@inproceedings{jin2023design,
+  title     = {Design of System for Chinese Sign Language Corpus Construction},
+  author    = {Jin, Peng and Liu, Yi and Lv, Xueqiang and Jing, Siyuan},
+  booktitle = {Proceedings of the 19th International Conference on Computational Intelligence and Security (CIS)},
+  year      = {2023},
+  url       = {https://rpsonline.com.sg/proceedings/cis2023/html/P205.html}
+}</code>
+              </div>
+            </li>
+          </ul>
+        </div>
+
+        <div class="pub-year-group">
+          <h4>2016</h4>
+          <ul class="pub-list">
+            <li data-topics="t5">
+              <strong>Peng Jin</strong>, Yue Zhang, Xingyuan Chen<sup>*</sup>, and Yunqing Xia. 2016.
+              <em>Bag-of-Embeddings for Text Classification.</em>
+              In Proceedings of the Twenty-Fifth International Joint Conference on Artificial Intelligence (IJCAI-16), New York, pp. 2824–2829.
+              <span class="pub-tier">CCF A</span>
+              <span class="pub-links">
+                <a href="https://ijcai.org/proceedings/2016/401" target="_blank" rel="noopener noreferrer">[Page]</a>
+                <a href="https://www.ijcai.org/Proceedings/16/Papers/401.pdf" target="_blank" rel="noopener noreferrer">[PDF]</a>
+                <button type="button" class="bib-toggle" aria-expanded="false" aria-controls="bib-c2016-1">[BIB]</button>
+              </span>
+              <div id="bib-c2016-1" class="bibtex-box">
+                <button type="button" class="bib-copy-btn" data-label="Copy">Copy</button>
+                <code>@inproceedings{jin2016bag,
+  title     = {Bag-of-Embeddings for Text Classification},
+  author    = {Jin, Peng and Zhang, Yue and Chen, Xingyuan and Xia, Yunqing},
+  booktitle = {Proceedings of the Twenty-Fifth International Joint Conference on Artificial Intelligence (IJCAI-16)},
+  pages     = {2824--2829},
+  year      = {2016},
+  url       = {https://ijcai.org/proceedings/2016/401}
+}</code>
+              </div>
+            </li>
+          </ul>
+        </div>
+
+        <div class="pub-year-group">
+          <h4>2015</h4>
+          <ul class="pub-list">
+            <li data-topics="t5">
+              Xingyuan Chen, Yunqing Xia, <strong>Peng Jin<sup>*</sup></strong>, and John Carroll. 2015.
+              <em>Dataless Text Classification with Descriptive LDA.</em>
+              In Proceedings of the 29th AAAI Conference on Artificial Intelligence (AAAI-15), Austin, TX, pp. 2224–2231.
+              <span class="pub-tier">CCF A</span>
+              <span class="pub-links">
+                <a href="https://doi.org/10.1609/aaai.v29i1.9506" target="_blank" rel="noopener noreferrer">[DOI]</a>
+                <a href="https://ojs.aaai.org/index.php/AAAI/article/view/9506" target="_blank" rel="noopener noreferrer">[Page]</a>
+                <button type="button" class="bib-toggle" aria-expanded="false" aria-controls="bib-c2015-1">[BIB]</button>
+              </span>
+              <div id="bib-c2015-1" class="bibtex-box">
+                <button type="button" class="bib-copy-btn" data-label="Copy">Copy</button>
+                <code>@inproceedings{chen2015dataless,
+  title     = {Dataless Text Classification with Descriptive LDA},
+  author    = {Chen, Xingyuan and Xia, Yunqing and Jin, Peng and Carroll, John},
+  booktitle = {Proceedings of the 29th AAAI Conference on Artificial Intelligence (AAAI-15)},
+  pages     = {2224--2231},
+  year      = {2015},
+  doi       = {10.1609/aaai.v29i1.9506}
+}</code>
+              </div>
+            </li>
+          </ul>
+        </div>
+
+        <div class="pub-year-group">
+          <h4>2014</h4>
+          <ul class="pub-list">
+            <li data-topics="t4">
+              Likun Qiu, Yue Zhang, <strong>Peng Jin</strong>, and Houfeng Wang. 2014.
+              <em>Multi-view Chinese Treebanking.</em>
+              In Proceedings of COLING 2014, pp. 257–268.
+              <span class="pub-tier">CCF B</span>
+              <span class="pub-links">
+                <a href="https://aclanthology.org/C14-1026/" target="_blank" rel="noopener noreferrer">[Page]</a>
+                <a href="https://aclanthology.org/C14-1026.pdf" target="_blank" rel="noopener noreferrer">[PDF]</a>
+                <button type="button" class="bib-toggle" aria-expanded="false" aria-controls="bib-c2014-1">[BIB]</button>
+              </span>
+              <div id="bib-c2014-1" class="bibtex-box">
+                <button type="button" class="bib-copy-btn" data-label="Copy">Copy</button>
+                <code>@inproceedings{qiu2014multiview,
+  title     = {Multi-view Chinese Treebanking},
+  author    = {Qiu, Likun and Zhang, Yue and Jin, Peng and Wang, Houfeng},
+  booktitle = {Proceedings of COLING 2014},
+  pages     = {257--268},
+  year      = {2014},
+  url       = {https://aclanthology.org/C14-1026/}
+}</code>
+              </div>
+            </li>
+          </ul>
+        </div>
+
+        <div class="pub-year-group">
+          <h4>2009</h4>
+          <ul class="pub-list">
+            <li data-topics="t4">
+              <strong>Peng Jin</strong>, Diana McCarthy, Rob Koeling, and John Carroll. 2009.
+              <em>Estimating and Exploiting the Entropy of Sense Distributions.</em>
+              In Proceedings of NAACL-HLT 2009 (Short Papers), pp. 233–236.
+              <span class="pub-tier">CCF C</span>
+              <span class="pub-links">
+                <a href="https://aclanthology.org/N09-2059/" target="_blank" rel="noopener noreferrer">[Page]</a>
+                <a href="https://aclanthology.org/N09-2059.pdf" target="_blank" rel="noopener noreferrer">[PDF]</a>
+                <button type="button" class="bib-toggle" aria-expanded="false" aria-controls="bib-c2009-1">[BIB]</button>
+              </span>
+              <div id="bib-c2009-1" class="bibtex-box">
+                <button type="button" class="bib-copy-btn" data-label="Copy">Copy</button>
+                <code>@inproceedings{jin2009estimating,
+  title     = {Estimating and Exploiting the Entropy of Sense Distributions},
+  author    = {Jin, Peng and McCarthy, Diana and Koeling, Rob and Carroll, John},
+  booktitle = {Proceedings of NAACL-HLT 2009, Companion Volume: Short Papers},
+  pages     = {233--236},
+  year      = {2009},
+  url       = {https://aclanthology.org/N09-2059/}
+}</code>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- Journal Articles (12 papers) -->
+      <section class="pub-category">
+        <h3>Journal Articles</h3>
+
+        <div class="pub-year-group">
+          <h4>2025</h4>
+          <ul class="pub-list">
+            <li data-topics="t1">
+              <strong>Peng Jin</strong>, Hongkai Li, Jun Yang, Yazhou Ren, Yuhao Li, Lilan Zhou, Jin Liu, Mei Zhang, Xiaorong Pu, and Siyuan Jing. 2025.
+              <em>A large dataset covering the Chinese national sign language for dual-view isolated sign language recognition.</em>
+              Scientific Data.
+              <span class="pub-tier">CAS Q2</span>
+              <span class="pub-links">
+                <a href="https://www.nature.com/articles/s41597-025-04986-x" target="_blank" rel="noopener noreferrer">[Page]</a>
+                <a href="https://doi.org/10.1038/s41597-025-04986-x" target="_blank" rel="noopener noreferrer">[DOI]</a>
+                <a href="https://arxiv.org/pdf/2506.06966" target="_blank" rel="noopener noreferrer">[arXiv PDF]</a>
+                <button type="button" class="bib-toggle" aria-expanded="false" aria-controls="bib-j2025-1">[BIB]</button>
+              </span>
+              <div id="bib-j2025-1" class="bibtex-box">
+                <button type="button" class="bib-copy-btn" data-label="Copy">Copy</button>
+                <code>@article{jin2025large,
+  title   = {A large dataset covering the Chinese national sign language for dual-view isolated sign language recognition},
+  author  = {Jin, Peng and Li, Hongkai and Yang, Jun and Ren, Yazhou and Li, Yuhao and Zhou, Lilan and Liu, Jin and Zhang, Mei and Pu, Xiaorong and Jing, Siyuan},
+  journal = {Scientific Data},
+  year    = {2025},
+  doi     = {10.1038/s41597-025-04986-x}
+}</code>
+              </div>
+            </li>
+            <li data-topics="t2">
+              Weishan Feng, <strong>Peng Jin</strong>, Xingyuan Chen<sup>*</sup>, Bing Wang, and Kuan Guo. 2025.
+              <em>Mitigating Self-Contradictory Hallucinations in Large Language Models via Adversarial Quadruples</em> (in Chinese).
+              Journal of Chinese Information Processing (中文信息学报), Vol. 39(8): 1–10.
+              <span class="pub-links">
+                <a href="http://jcip.cipsc.org.cn/cn/article/id/zwxxxb_3957" target="_blank" rel="noopener noreferrer">[Page]</a>
+                <button type="button" class="bib-toggle" aria-expanded="false" aria-controls="bib-j2025-2">[BIB]</button>
+              </span>
+              <div id="bib-j2025-2" class="bibtex-box">
+                <button type="button" class="bib-copy-btn" data-label="Copy">Copy</button>
+                <code>@article{feng2025adversarial,
+  title   = {对抗性四元组缓解大语言模型自相矛盾型幻觉研究},
+  author  = {冯巍山 and 金澎 and 陈兴元 and 王兵 and 郭宽},
+  journal = {中文信息学报},
+  volume  = {39},
+  number  = {8},
+  pages   = {1--10},
+  year    = {2025},
+  url     = {http://jcip.cipsc.org.cn/cn/article/id/zwxxxb_3957}
+}</code>
+              </div>
+            </li>
+            <li data-topics="t1">
+              Yazhou Ren, Hongkai Li, Yuhao Li, Jingyu Pu, Xiaorong Pu, Siyuan Jing, <strong>Peng Jin</strong>, and Lifang He. 2025.
+              <em>Multi-modal isolated sign language recognition based on self-paced learning.</em>
+              Expert Systems with Applications, Vol. 291, 128340.
+              <span class="pub-links">
+                <a href="https://doi.org/10.1016/j.eswa.2025.128340" target="_blank" rel="noopener noreferrer">[DOI]</a>
+                <a href="https://github.com/leehkk/Chinese-SLR" target="_blank" rel="noopener noreferrer">[Code]</a>
+                <button type="button" class="bib-toggle" aria-expanded="false" aria-controls="bib-j2025-3">[BIB]</button>
+              </span>
+              <div id="bib-j2025-3" class="bibtex-box">
+                <button type="button" class="bib-copy-btn" data-label="Copy">Copy</button>
+                <code>@article{ren2025multimodal,
+  title   = {Multi-modal isolated sign language recognition based on self-paced learning},
+  author  = {Ren, Yazhou and Li, Hongkai and Li, Yuhao and Pu, Jingyu and Pu, Xiaorong and Jing, Siyuan and Jin, Peng and He, Lifang},
+  journal = {Expert Systems with Applications},
+  volume  = {291},
+  pages   = {128340},
+  year    = {2025},
+  doi     = {10.1016/j.eswa.2025.128340}
+}</code>
+              </div>
+            </li>
+          </ul>
+        </div>
+
+        <div class="pub-year-group">
+          <h4>2024</h4>
+          <ul class="pub-list">
+            <li data-topics="t6">
+              Ni Zhang, Wuyang Zhu, <strong>Peng Jin</strong>, Guo Huang, and Yi-Fei Pu<sup>*</sup>. 2024.
+              <em>Fractional Fuzzy Neural System: Fractional Differential-Based Compensation Prediction for Reputation Infringement Cases.</em>
+              Fractal and Fractional, Vol. 8(3), 172.
+              <span class="pub-tier">CAS Q1</span>
+              <span class="pub-links">
+                <a href="https://www.mdpi.com/2504-3110/8/3/172" target="_blank" rel="noopener noreferrer">[Page]</a>
+                <a href="https://doi.org/10.3390/fractalfract8030172" target="_blank" rel="noopener noreferrer">[DOI]</a>
+                <button type="button" class="bib-toggle" aria-expanded="false" aria-controls="bib-j2024-1">[BIB]</button>
+              </span>
+              <div id="bib-j2024-1" class="bibtex-box">
+                <button type="button" class="bib-copy-btn" data-label="Copy">Copy</button>
+                <code>@article{zhang2024fractional,
+  title   = {Fractional Fuzzy Neural System: Fractional Differential-Based Compensation Prediction for Reputation Infringement Cases},
+  author  = {Zhang, Ni and Zhu, Wuyang and Jin, Peng and Huang, Guo and Pu, Yi-Fei},
+  journal = {Fractal and Fractional},
+  volume  = {8},
+  number  = {3},
+  pages   = {172},
+  year    = {2024},
+  doi     = {10.3390/fractalfract8030172}
+}</code>
+              </div>
+            </li>
+          </ul>
+        </div>
+
+        <div class="pub-year-group">
+          <h4>2022</h4>
+          <ul class="pub-list">
+            <li data-topics="t2">
+              Xingyuan Chen<sup>#</sup>, <strong>Peng Jin<sup>#</sup></strong>, Ping Cai, Hongjun Wang, Xinyu Dai<sup>*</sup>, and Jiajun Chen<sup>*</sup>. 2022.
+              <em>The detection of distributional discrepancy for language GANs.</em>
+              Connection Science, Vol. 34(1): 1736–1750.
+              <span class="pub-tier">CCF C, SCI Q3</span>
+              <span class="pub-links">
+                <a href="https://doi.org/10.1080/09540091.2022.2080182" target="_blank" rel="noopener noreferrer">[DOI]</a>
+                <button type="button" class="bib-toggle" aria-expanded="false" aria-controls="bib-j2022-1">[BIB]</button>
+              </span>
+              <div id="bib-j2022-1" class="bibtex-box">
+                <button type="button" class="bib-copy-btn" data-label="Copy">Copy</button>
+                <code>@article{chen2022detection,
+  title   = {The detection of distributional discrepancy for language GANs},
+  author  = {Chen, Xingyuan and Jin, Peng and Cai, Ping and Wang, Hongjun and Dai, Xinyu and Chen, Jiajun},
+  journal = {Connection Science},
+  volume  = {34},
+  number  = {1},
+  pages   = {1736--1750},
+  year    = {2022},
+  doi     = {10.1080/09540091.2022.2080182}
+}</code>
+              </div>
+            </li>
+          </ul>
+        </div>
+
+        <div class="pub-year-group">
+          <h4>2021</h4>
+          <ul class="pub-list">
+            <li data-topics="t2">
+              Xingyuan Chen<sup>#</sup>, <strong>Peng Jin<sup>#</sup></strong>, Yanzhe Li, Jiuhua Zhang, Xinyu Dai<sup>*</sup>, and Jiajun Chen<sup>*</sup>. 2021.
+              <em>Adversarial subsequences for unconditional text generation.</em>
+              Computer Speech &amp; Language, Vol. 70, 101242.
+              <span class="pub-tier">CCF C, SCI Q2</span>
+              <span class="pub-links">
+                <a href="https://doi.org/10.1016/j.csl.2021.101242" target="_blank" rel="noopener noreferrer">[DOI]</a>
+                <a href="https://arxiv.org/abs/1905.12835" target="_blank" rel="noopener noreferrer">[arXiv]</a>
+                <button type="button" class="bib-toggle" aria-expanded="false" aria-controls="bib-j2021-1">[BIB]</button>
+              </span>
+              <div id="bib-j2021-1" class="bibtex-box">
+                <button type="button" class="bib-copy-btn" data-label="Copy">Copy</button>
+                <code>@article{chen2021adversarial,
+  title   = {Adversarial subsequences for unconditional text generation},
+  author  = {Chen, Xingyuan and Jin, Peng and Li, Yanzhe and Zhang, Jiuhua and Dai, Xinyu and Chen, Jiajun},
+  journal = {Computer Speech \&amp; Language},
+  volume  = {70},
+  pages   = {101242},
+  year    = {2021},
+  doi     = {10.1016/j.csl.2021.101242}
+}</code>
+              </div>
+            </li>
+            <li data-topics="t2">
+              Ping Cai, Xingyuan Chen, <strong>Peng Jin<sup>*</sup></strong>, Hongjun Wang, and Tianrui Li. 2021.
+              <em>Distributional discrepancy: A metric for unconditional text generation.</em>
+              Knowledge-Based Systems, Vol. 217, 106850.
+              <span class="pub-tier">CCF C, SCI Q1</span>
+              <span class="pub-links">
+                <a href="https://doi.org/10.1016/j.knosys.2021.106850" target="_blank" rel="noopener noreferrer">[DOI]</a>
+                <a href="https://arxiv.org/pdf/2005.01282" target="_blank" rel="noopener noreferrer">[arXiv PDF]</a>
+                <button type="button" class="bib-toggle" aria-expanded="false" aria-controls="bib-j2021-2">[BIB]</button>
+              </span>
+              <div id="bib-j2021-2" class="bibtex-box">
+                <button type="button" class="bib-copy-btn" data-label="Copy">Copy</button>
+                <code>@article{cai2021distributional,
+  title   = {Distributional discrepancy: A metric for unconditional text generation},
+  author  = {Cai, Ping and Chen, Xingyuan and Jin, Peng and Wang, Hongjun and Li, Tianrui},
+  journal = {Knowledge-Based Systems},
+  volume  = {217},
+  pages   = {106850},
+  year    = {2021},
+  doi     = {10.1016/j.knosys.2021.106850}
+}</code>
+              </div>
+            </li>
+          </ul>
+        </div>
+
+        <div class="pub-year-group">
+          <h4>2018</h4>
+          <ul class="pub-list">
+            <li data-topics="t6">
+              Jielei Chu, Hongjun Wang, Hua Meng, <strong>Peng Jin</strong>, and Tianrui Li. 2018.
+              <em>Restricted Boltzmann Machines With Gaussian Visible Units Guided by Pairwise Constraints.</em>
+              IEEE Transactions on Cybernetics, Vol. 49(12): 4321–4334.
+              <span class="pub-tier">CCF B, SCI</span>
+              <span class="pub-links">
+                <a href="https://doi.org/10.1109/TCYB.2018.2863601" target="_blank" rel="noopener noreferrer">[DOI]</a>
+                <a href="https://arxiv.org/pdf/1701.03647" target="_blank" rel="noopener noreferrer">[arXiv PDF]</a>
+                <button type="button" class="bib-toggle" aria-expanded="false" aria-controls="bib-j2018-1">[BIB]</button>
+              </span>
+              <div id="bib-j2018-1" class="bibtex-box">
+                <button type="button" class="bib-copy-btn" data-label="Copy">Copy</button>
+                <code>@article{chu2018restricted,
+  title   = {Restricted Boltzmann Machines With Gaussian Visible Units Guided by Pairwise Constraints},
+  author  = {Chu, Jielei and Wang, Hongjun and Meng, Hua and Jin, Peng and Li, Tianrui},
+  journal = {IEEE Transactions on Cybernetics},
+  volume  = {49},
+  number  = {12},
+  pages   = {4321--4334},
+  year    = {2018},
+  doi     = {10.1109/TCYB.2018.2863601}
+}</code>
+              </div>
+            </li>
+          </ul>
+        </div>
+
+        <div class="pub-year-group">
+          <h4>2013</h4>
+          <ul class="pub-list">
+            <li data-topics="t4">
+              Yunfang Wu and <strong>Peng Jin</strong>. 2013.
+              <em>SemEval-2010 Task 18: Disambiguating Sentiment Ambiguous Adjectives.</em>
+              Language Resources and Evaluation, Vol. 47(3): 743–755.
+              <span class="pub-tier">CCF C, SCI</span>
+              <span class="pub-links">
+                <a href="https://doi.org/10.1007/s10579-012-9206-z" target="_blank" rel="noopener noreferrer">[DOI]</a>
+                <a href="https://aclanthology.org/S10-1014/" target="_blank" rel="noopener noreferrer">[2010 Workshop]</a>
+                <button type="button" class="bib-toggle" aria-expanded="false" aria-controls="bib-j2013-1">[BIB]</button>
+              </span>
+              <div id="bib-j2013-1" class="bibtex-box">
+                <button type="button" class="bib-copy-btn" data-label="Copy">Copy</button>
+                <code>@article{wu2013semeval,
+  title   = {SemEval-2010 Task 18: Disambiguating Sentiment Ambiguous Adjectives},
+  author  = {Wu, Yunfang and Jin, Peng},
+  journal = {Language Resources and Evaluation},
+  volume  = {47},
+  number  = {3},
+  pages   = {743--755},
+  year    = {2013},
+  doi     = {10.1007/s10579-012-9206-z}
+}</code>
+              </div>
+            </li>
+          </ul>
+        </div>
+
+        <div class="pub-year-group">
+          <h4>2012</h4>
+          <ul class="pub-list">
+            <li data-topics="t4">
+              <strong>Peng Jin</strong>, John Carroll, Yunfang Wu, and Diana McCarthy. 2012.
+              <em>Distributional Similarity for Chinese: Exploiting Characters and Radicals.</em>
+              Mathematical Problems in Engineering, Vol. 2012.
+              <span class="pub-tier">SCI Q2</span>
+              <span class="pub-links">
+                <a href="https://doi.org/10.1155/2012/347257" target="_blank" rel="noopener noreferrer">[DOI]</a>
+                <button type="button" class="bib-toggle" aria-expanded="false" aria-controls="bib-j2012-1">[BIB]</button>
+              </span>
+              <div id="bib-j2012-1" class="bibtex-box">
+                <button type="button" class="bib-copy-btn" data-label="Copy">Copy</button>
+                <code>@article{jin2012distributional,
+  title   = {Distributional Similarity for Chinese: Exploiting Characters and Radicals},
+  author  = {Jin, Peng and Carroll, John and Wu, Yunfang and McCarthy, Diana},
+  journal = {Mathematical Problems in Engineering},
+  volume  = {2012},
+  year    = {2012},
+  doi     = {10.1155/2012/347257}
+}</code>
+              </div>
+            </li>
+          </ul>
+        </div>
+
+        <div class="pub-year-group">
+          <h4>2008</h4>
+          <ul class="pub-list">
+            <li data-topics="t4">
+              <strong>Peng Jin</strong>, Yunfang Wu, and Shiwen Yu. 2008.
+              <em>A Survey on the Construction of Word Sense-Annotated Corpora</em> (in Chinese).
+              Journal of Chinese Information Processing (中文信息学报), Vol. 22(3): 16–23.
+              <span class="pub-links">
+                <button type="button" class="bib-toggle" aria-expanded="false" aria-controls="bib-j2008-1">[BIB]</button>
+              </span>
+              <div id="bib-j2008-1" class="bibtex-box">
+                <button type="button" class="bib-copy-btn" data-label="Copy">Copy</button>
+                <code>@article{jin2008survey,
+  title   = {词义标注语料库建设综述},
+  author  = {金澎 and 吴云芳 and 俞士汶},
+  journal = {中文信息学报},
+  volume  = {22},
+  number  = {3},
+  pages   = {16--23},
+  year    = {2008}
+}</code>
+              </div>
+            </li>
+            <li data-topics="t4">
+              Yunfang Wu, Miao Wang, <strong>Peng Jin</strong>, and Shiwen Yu. 2008.
+              <em>Research on Chinese Word Sense Disambiguation Based on Ensemble of Multiple Classifiers</em> (in Chinese).
+              Journal of Computer Research and Development (计算机研究与发展), Vol. 45(8): 1354–1361.
+              <span class="pub-links">
+                <button type="button" class="bib-toggle" aria-expanded="false" aria-controls="bib-j2008-2">[BIB]</button>
+              </span>
+              <div id="bib-j2008-2" class="bibtex-box">
+                <button type="button" class="bib-copy-btn" data-label="Copy">Copy</button>
+                <code>@article{wu2008ensemble,
+  title   = {多分类器集成的汉语词义消歧研究},
+  author  = {吴云芳 and 王淼 and 金澎 and 俞士汶},
+  journal = {计算机研究与发展},
+  volume  = {45},
+  number  = {8},
+  pages   = {1354--1361},
+  year    = {2008}
+}</code>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      &copy; Peng Jin &middot; Leshan Normal University &middot; More on
+      <a href="https://scholar.google.com/citations?user=Fbf-sk0AAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer">Google Scholar</a>
+      and
+      <a href="https://dblp.org/pid/68/2735" target="_blank" rel="noopener noreferrer">DBLP</a>
+    </footer>
+  </div>
+
+  <script src="assets/publications.js"></script>
+</body>
+</html>

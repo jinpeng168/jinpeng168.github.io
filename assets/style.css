@@ -1,0 +1,456 @@
+/* Academic Personal Homepage Stylesheet — Prof. Peng Jin
+ * Modeled after the classic, clean layout of frcchang.github.io
+ * Zero external CDN dependencies — works offline and on GitHub Pages.
+ */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 16px;
+}
+
+body {
+  margin: 0;
+  padding: 20px 16px;
+  background-color: #eeeeee;
+  color: #222222;
+  font-family: "Trebuchet MS", "Helvetica Neue", Arial, Helvetica, "PingFang SC", "Microsoft YaHei", sans-serif;
+  font-size: 14.5px;
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+}
+
+a {
+  color: #2b6cb0;
+  text-decoration: none;
+}
+
+a:hover,
+a:focus {
+  color: #1a4971;
+  text-decoration: underline;
+}
+
+h1, h2, h3, h4 {
+  font-family: "Trebuchet MS", "Helvetica Neue", Arial, Helvetica, "PingFang SC", "Microsoft YaHei", sans-serif;
+  color: #1a1a1a;
+  font-weight: 700;
+  line-height: 1.3;
+  margin-top: 0;
+}
+
+h3 {
+  font-size: 20px;
+}
+
+h4 {
+  font-size: 17px;
+  margin-top: 28px;
+  margin-bottom: 10px;
+}
+
+p {
+  margin: 0 0 12px;
+}
+
+ul, ol {
+  margin: 0 0 14px;
+  padding-left: 22px;
+}
+
+li {
+  margin-bottom: 7px;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* Main centered white container */
+.page-container {
+  max-width: 980px;
+  margin: 0 auto;
+  background-color: #ffffff;
+  border: 1px solid #dddddd;
+  padding: 36px 46px 44px;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.04);
+}
+
+/* Header & right-aligned profile card */
+.site-header {
+  width: 100%;
+}
+
+.profile-row {
+  display: flex;
+  justify-content: flex-end;
+  padding-bottom: 26px;
+}
+
+.profile-card {
+  display: inline-block;
+  text-align: center;
+  min-width: 210px;
+}
+
+.profile-photo {
+  display: block;
+  width: 150px;
+  height: auto;
+  margin: 0 auto 10px;
+  padding: 4px;
+  background-color: #ffffff;
+  border: 1px solid #dddddd;
+  border-radius: 4px;
+}
+
+.profile-name {
+  margin: 8px 0 4px;
+  font-size: 22px;
+  font-weight: 700;
+  color: #1a1a1a;
+}
+
+.profile-subtitle {
+  margin: 0 0 4px;
+  font-size: 13px;
+  color: #555555;
+}
+
+.profile-meta {
+  margin: 3px 0;
+  font-size: 13.5px;
+  color: #333333;
+}
+
+/* Primary navigation bar */
+.site-nav {
+  list-style: none;
+  margin: 0;
+  padding: 0 0 10px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 26px;
+  border-bottom: 1px solid #e5e5e5;
+}
+
+.site-nav li {
+  margin: 0;
+}
+
+.site-nav a {
+  display: inline-block;
+  padding: 6px 8px;
+  font-size: 15px;
+  color: #2b6cb0;
+  border-bottom: 2px solid transparent;
+  transition: color 0.15s ease, border-color 0.15s ease;
+}
+
+.site-nav a:hover {
+  text-decoration: none;
+  color: #1a4971;
+  background-color: #f5f7fa;
+  border-radius: 3px 3px 0 0;
+}
+
+.site-nav a.active {
+  color: #1a1a1a;
+  font-weight: 700;
+  border-bottom-color: #2b6cb0;
+}
+
+/* Content area */
+.content {
+  padding: 26px 8px 12px;
+}
+
+/* Quick links row (dashed underline, faithful to reference) */
+.link-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px 40px;
+  margin: 18px 0 22px;
+}
+
+.styled-link {
+  font-weight: 700;
+  color: #2b6cb0;
+  text-decoration: none;
+  border-bottom: 2px dashed #222222;
+  padding-bottom: 2px;
+  transition: color 0.15s ease, border-color 0.15s ease;
+}
+
+.styled-link:hover {
+  color: #1a4971;
+  border-bottom-color: #2b6cb0;
+  text-decoration: none;
+}
+
+/* Section subtitles / clean itemized lists */
+.section-heading {
+  font-size: 19px;
+  padding-bottom: 6px;
+  border-bottom: 1px solid #e5e5e5;
+  margin-top: 28px;
+  margin-bottom: 14px;
+}
+
+.section-heading:first-child {
+  margin-top: 0;
+}
+
+.item-list li {
+  margin-bottom: 11px;
+  line-height: 1.65;
+}
+
+.item-meta {
+  font-weight: 700;
+  color: #333333;
+}
+
+.item-note {
+  color: #555555;
+  font-size: 13.5px;
+}
+
+/* Publication page: topic filter buttons */
+.filter-section {
+  margin-bottom: 20px;
+}
+
+.filter-heading {
+  font-size: 19px;
+  margin-bottom: 12px;
+}
+
+.topic-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.topic-btn {
+  display: inline-block;
+  padding: 6px 12px;
+  font-family: inherit;
+  font-size: 13.5px;
+  font-weight: 700;
+  color: #333333;
+  background-color: #f4f4f4;
+  border: 1px solid #cccccc;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+}
+
+.topic-btn:hover {
+  background-color: #e6e6e6;
+  border-color: #adadad;
+}
+
+.topic-btn.active {
+  color: #ffffff;
+  background-color: #2b6cb0;
+  border-color: #2b6cb0;
+}
+
+.pub-count {
+  margin: 12px 0 0;
+  font-size: 13px;
+  color: #666666;
+}
+
+.pub-legend {
+  margin: 4px 0 0;
+  font-size: 12.5px;
+  color: #666666;
+}
+
+/* Publication lists */
+.pub-category {
+  margin-top: 26px;
+}
+
+.pub-category h3 {
+  font-size: 20px;
+  padding-bottom: 6px;
+  border-bottom: 1px solid #e5e5e5;
+  margin-bottom: 14px;
+}
+
+.pub-year-group h4 {
+  font-size: 16.5px;
+  margin-top: 18px;
+  margin-bottom: 8px;
+  color: #333333;
+}
+
+.pub-list {
+  padding-left: 22px;
+  margin-bottom: 10px;
+}
+
+.pub-list li {
+  margin-bottom: 12px;
+  line-height: 1.62;
+}
+
+.pub-tier {
+  display: inline-block;
+  margin-left: 4px;
+  padding: 0 6px;
+  font-size: 11.5px;
+  font-weight: 700;
+  color: #1e4e79;
+  background-color: #edf4fb;
+  border: 1px solid #c5dcf1;
+  border-radius: 3px;
+  vertical-align: baseline;
+}
+
+.pub-links {
+  margin-left: 4px;
+}
+
+.pub-links a,
+.bib-toggle {
+  font-size: 13.5px;
+  margin-right: 4px;
+  white-space: nowrap;
+}
+
+.bib-toggle {
+  padding: 0;
+  border: none;
+  background: none;
+  color: #2b6cb0;
+  font-family: inherit;
+  cursor: pointer;
+}
+
+.bib-toggle:hover {
+  color: #1a4971;
+  text-decoration: underline;
+}
+
+.bibtex-box {
+  display: none;
+  position: relative;
+  margin-top: 8px;
+  padding: 10px 58px 10px 12px;
+  background-color: #f8f9fa;
+  border: 1px solid #e1e4e8;
+  border-left: 3px solid #2b6cb0;
+  border-radius: 3px;
+  font-family: Consolas, "Courier New", monospace;
+  font-size: 12.5px;
+  line-height: 1.5;
+  white-space: pre-wrap;
+  word-break: break-word;
+}
+
+.bibtex-box.open {
+  display: block;
+}
+
+.bib-copy-btn {
+  position: absolute;
+  top: 6px;
+  right: 8px;
+  padding: 2px 8px;
+  font-size: 11.5px;
+  font-family: inherit;
+  color: #333333;
+  background-color: #ffffff;
+  border: 1px solid #cccccc;
+  border-radius: 3px;
+  cursor: pointer;
+}
+
+.bib-copy-btn:hover {
+  background-color: #eeeeee;
+}
+
+.is-hidden {
+  display: none !important;
+}
+
+.empty-notice {
+  padding: 18px;
+  color: #666666;
+  font-style: italic;
+}
+
+/* Footer */
+.site-footer {
+  margin-top: 34px;
+  padding-top: 14px;
+  border-top: 1px solid #eeeeee;
+  text-align: center;
+  font-size: 12.5px;
+  color: #777777;
+}
+
+/* Responsive layout */
+@media (max-width: 680px) {
+  body {
+    padding: 0;
+  }
+
+  .page-container {
+    border-left: none;
+    border-right: none;
+    padding: 24px 20px 32px;
+  }
+
+  .profile-row {
+    justify-content: center;
+    padding-bottom: 20px;
+  }
+
+  .site-nav {
+    justify-content: center;
+    gap: 6px 14px;
+  }
+
+  .content {
+    padding: 20px 0 10px;
+  }
+
+  .link-container {
+    gap: 10px 24px;
+  }
+}
+
+/* Print-friendly styles */
+@media print {
+  body {
+    background-color: #ffffff;
+    padding: 0;
+  }
+
+  .page-container {
+    max-width: none;
+    border: none;
+    box-shadow: none;
+    padding: 0;
+  }
+
+  .site-nav,
+  .filter-section,
+  .bib-copy-btn {
+    display: none;
+  }
+
+  a {
+    color: #000000;
+  }
+}
