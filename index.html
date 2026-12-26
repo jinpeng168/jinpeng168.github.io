@@ -1,15 +1,34 @@
 <!DOCTYPE html>
+<!--
+  ============================================================
+  文件：index.html（个人主页 / 首页）
+  职责：展示个人头像与联系方式、个人简介、外部快捷链接、
+        研究方向、学术兼职、著作/章节/译著、荣誉与奖项。
+  提示：
+    1. 顶部头像/姓名/邮箱和导航栏在 4 个 HTML 文件中各有一份，
+       修改这些共用部分时，请同步修改：
+       index.html / publication.html / projects.html / teaching.html
+    2. 本站为纯静态页面，修改保存后直接双击即可在本地预览。
+  ============================================================
+-->
 <html lang="en">
 <head>
+  <!-- 页面编码与手机端自适应视口设置（一般无需修改） -->
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- 浏览器标签页显示的标题 -->
   <title>Peng Jin</title>
+  <!-- 搜索引擎摘要描述（不影响页面正文显示） -->
   <meta name="description" content="Academic personal homepage of Peng Jin, Professor at Leshan Normal University.">
+  <!-- 引入全局统一样式表 -->
   <link rel="stylesheet" href="assets/style.css">
 </head>
 <body>
+  <!-- 全站居中的白底主容器（宽度与内边距在 assets/style.css 的 .page-container 中调整） -->
   <div class="page-container">
+    <!-- ==================== 顶部页眉区（4 个页面共用） ==================== -->
     <header class="site-header">
+      <!-- 右上角个人证件照与联系卡片：换照片直接覆盖 assets/avatar.jpg；改姓名/职称/邮箱请 4 页同步修改 -->
       <div class="profile-row">
         <div class="profile-card">
           <img class="profile-photo" src="assets/avatar.jpg" alt="Portrait of Peng Jin">
@@ -19,6 +38,8 @@
         </div>
       </div>
 
+      <!-- 顶部主导航栏：class="active" 表示当前所在页面（下划线高亮）。
+           如需新增页面（如 software.html），复制一行 <li> 并在 4 个页面的导航里同步加上 -->
       <nav aria-label="Primary navigation">
         <ul class="site-nav">
           <li><a href="index.html" class="active">Homepage</a></li>
@@ -29,7 +50,10 @@
       </nav>
     </header>
 
+    <!-- ==================== 首页正文区 ==================== -->
     <main class="content">
+      <!-- 模块 1：个人简介（Biography）
+           修改学历、任职、论文/基金/专利数量统计直接改下方 <p> 段落文字即可 -->
       <h4>Biography</h4>
       <p>
         Peng Jin holds a PhD and is a Professor and Master's Supervisor. He received his PhD from the Department of
@@ -45,16 +69,22 @@
         national invention patents.
       </p>
 
+      <!-- 模块 2：快捷外部链接栏（虚线下划线样式）
+           如需新增个人简历下载（如 pub/cv.pdf）或其他主页入口，复制一行 <a class="styled-link" ...> 即可。
+           注意：若修改 NLP Agent 网址，请同步修改 teaching.html 中对应的链接。 -->
       <div class="link-container">
         <a class="styled-link" href="https://scholar.google.com/citations?user=Fbf-sk0AAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer">Google Scholar</a>
         <a class="styled-link" href="https://test.lsnunlp.com/" target="_blank" rel="noopener noreferrer">NLP Agent</a>
       </div>
 
+      <!-- 模块 3：研究方向（Research Interests） -->
       <h4>Research Interests</h4>
       <p>
         Natural Language Processing (NLP) and Large Language Models (LLMs).
       </p>
 
+      <!-- 模块 4：学术兼职与社会服务（Professional Memberships & Academic Service）
+           新增或删除条目只需增删 <li>...</li> -->
       <h4>Professional Memberships &amp; Academic Service</h4>
       <ul class="item-list">
         <li>Senior Member, China Computer Federation (CCF)</li>
@@ -64,6 +94,8 @@
         <li>Regular Reviewer for international AI conferences including ACL, AAAI, and IJCAI</li>
       </ul>
 
+      <!-- 模块 5：著作、教材章节与译著（Books, Chapters & Translations）
+           每本书为一个 <li>；外链放在 <span class="pub-links"> 内，target="_blank" 表示在新标签页打开 -->
       <h4>Books, Chapters &amp; Translations</h4>
       <ul class="item-list">
         <li>
@@ -99,6 +131,8 @@
         </li>
       </ul>
 
+      <!-- 模块 6：荣誉与奖项（Honors & Awards）
+           建议按年份从新到旧排列；新增一条只需在列表最上方复制一个 <li> -->
       <h4>Honors &amp; Awards</h4>
       <ul class="item-list">
         <li><span class="item-meta">2026:</span> First Prize, 10th Sichuan Provincial Higher Education Teaching Achievement Award (Ranked 6th).</li>
@@ -109,6 +143,7 @@
       </ul>
     </main>
 
+    <!-- ==================== 底部页脚区 ==================== -->
     <footer class="site-footer">
       &copy; Peng Jin &middot; Leshan Normal University
     </footer>

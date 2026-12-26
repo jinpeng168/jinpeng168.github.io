@@ -1,15 +1,36 @@
 <!DOCTYPE html>
+<!--
+  ============================================================
+  文件：teaching.html（教学与课程平台页）
+  职责：展示教改项目、教学智能体平台（NLP Agent），以及后续
+        可启用的授课列表与 PPT / PDF 讲义下载区。
+  维护说明：
+    1. 顶部头像/姓名/邮箱和导航栏与其余 3 个 HTML 共用，改时需同步。
+    2. 上传教学 PPT / PDF 步骤：
+       (a) 在网站根目录新建 teaching/课程名/（如 teaching/nlp2026/）；
+       (b) 放入英文/数字/下划线命名的课件（单文件建议小于 50 MB）；
+       (c) 取消下方 Courses 模块的注释并填好对应 href 链接；
+       (d) 用 git add -A、git commit、git push 一并提交上线。
+  ============================================================
+-->
 <html lang="en">
 <head>
+  <!-- 页面编码与手机端自适应视口设置 -->
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- 浏览器标签页标题 -->
   <title>Teaching | Peng Jin</title>
+  <!-- 搜索引擎摘要描述 -->
   <meta name="description" content="Teaching reform projects and courses of Peng Jin.">
+  <!-- 引入全局统一样式表 -->
   <link rel="stylesheet" href="assets/style.css">
 </head>
 <body>
+  <!-- 全站居中白底主容器 -->
   <div class="page-container">
+    <!-- ==================== 顶部页眉区（4 个页面共用） ==================== -->
     <header class="site-header">
+      <!-- 右上角个人证件照与联系卡片（4 页同步维护） -->
       <div class="profile-row">
         <div class="profile-card">
           <img class="profile-photo" src="assets/avatar.jpg" alt="Portrait of Peng Jin">
@@ -19,6 +40,7 @@
         </div>
       </div>
 
+      <!-- 顶部主导航栏（当前页为 Teaching） -->
       <nav aria-label="Primary navigation">
         <ul class="site-nav">
           <li><a href="index.html">Homepage</a></li>
@@ -29,7 +51,9 @@
       </nav>
     </header>
 
+    <!-- ==================== 教学正文区 ==================== -->
     <main class="content">
+      <!-- 模块 1：主持主要教改项目（当前 2 项） -->
       <h3 class="section-heading">Major Teaching Reform Projects Led</h3>
       <ul class="item-list">
         <li>
@@ -43,6 +67,8 @@
         </li>
       </ul>
 
+      <!-- 模块 2：教学平台入口（NLP Agent）
+           如后续切换正式域名，请同步修改 index.html 快捷链接栏里的地址 -->
       <h3 class="section-heading">Teaching Platform</h3>
       <ul class="item-list">
         <li>
@@ -54,18 +80,25 @@
         </li>
       </ul>
 
-      <!-- 以后如需添加具体授课列表和 PPT/PDF 讲义下载，可将讲义放入 teaching/ 目录后取消下方注释并填写 -->
+      <!-- 模块 3（预留）：课程清单与课件下载区
+           启用方式：删除下方两处注释符号，并把课件放入 teaching/ 对应目录后修改链接。
+           说明：.pptx 浏览器默认直接下载；.pdf 加 download 属性可强制直接下载，不加则在线预览 -->
       <!--
       <h3 class="section-heading">Courses</h3>
       <ul class="item-list">
         <li>
-          <span class="item-meta">2026, Fall term.</span> Course Name. Leshan Normal University.
-          <div>[Lecture Notes: <a href="teaching/Lecture1.pptx" download>Lecture 1 (PPTX)</a>]</div>
+          <span class="item-meta">2026, Fall term.</span> Natural Language Processing. Leshan Normal University.
+          <div>
+            [Lecture Notes:
+            <a href="teaching/nlp2026/Lecture1.pptx" download>Lecture 1 (PPTX)</a>,
+            <a href="teaching/nlp2026/Lecture1.pdf" target="_blank" rel="noopener noreferrer">Lecture 1 (PDF)</a>]
+          </div>
         </li>
       </ul>
       -->
     </main>
 
+    <!-- ==================== 底部页脚区 ==================== -->
     <footer class="site-footer">
       &copy; Peng Jin &middot; Leshan Normal University
     </footer>

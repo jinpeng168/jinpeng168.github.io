@@ -1,18 +1,23 @@
-/* Academic Personal Homepage Stylesheet — Prof. Peng Jin
- * Modeled after the classic, clean layout of frcchang.github.io
- * Zero external CDN dependencies — works offline and on GitHub Pages.
- */
+/* ============================================================
+ * 文件：assets/style.css（全站统一样式表）
+ * 职责：控制 4 个 HTML 页面的整体配色、字体、排版间距、
+ *       导航栏、论文筛选按钮、BibTeX 引用框、手机端适配与打印效果。
+ * 特点：零外部 CDN 依赖，离线预览与 GitHub Pages 上线均可正常运行。
+ * ============================================================ */
 
+/* 1. 全局盒模型重置：让 padding 和 border 计入元素总宽度，避免布局错位 */
 *,
 *::before,
 *::after {
   box-sizing: border-box;
 }
 
+/* 基准字号 */
 html {
   font-size: 16px;
 }
 
+/* 页面整体背景（浅灰 #eeeeee）、默认文字色、字体栈与行高 */
 body {
   margin: 0;
   padding: 20px 16px;
@@ -24,6 +29,7 @@ body {
   -webkit-font-smoothing: antialiased;
 }
 
+/* 全局链接颜色与悬停样式（经典学术蓝 #2b6cb0） */
 a {
   color: #2b6cb0;
   text-decoration: none;
@@ -35,6 +41,7 @@ a:focus {
   text-decoration: underline;
 }
 
+/* 标题字体与层级字号 */
 h1, h2, h3, h4 {
   font-family: "Trebuchet MS", "Helvetica Neue", Arial, Helvetica, "PingFang SC", "Microsoft YaHei", sans-serif;
   color: #1a1a1a;
@@ -53,6 +60,7 @@ h4 {
   margin-bottom: 10px;
 }
 
+/* 段落、列表与图片基础样式 */
 p {
   margin: 0 0 12px;
 }
@@ -71,7 +79,7 @@ img {
   height: auto;
 }
 
-/* Main centered white container */
+/* 2. 主体居中白底卡片容器：修改 max-width 可调整整体页面宽度 */
 .page-container {
   max-width: 980px;
   margin: 0 auto;
@@ -81,23 +89,26 @@ img {
   box-shadow: 0 1px 4px rgba(0, 0, 0, 0.04);
 }
 
-/* Header & right-aligned profile card */
+/* 3. 顶部页眉与右上角个人头像卡片 */
 .site-header {
   width: 100%;
 }
 
+/* 卡片右对齐（flex-end）；想居中可改成 center */
 .profile-row {
   display: flex;
   justify-content: flex-end;
   padding-bottom: 26px;
 }
 
+/* 头像与文字整体居中 */
 .profile-card {
   display: inline-block;
   text-align: center;
   min-width: 210px;
 }
 
+/* 证件照尺寸（默认宽 150px，高度等比缩放不裁切）及白色相框 */
 .profile-photo {
   display: block;
   width: 150px;
@@ -109,6 +120,7 @@ img {
   border-radius: 4px;
 }
 
+/* 头像下方姓名、职称与邮箱 */
 .profile-name {
   margin: 8px 0 4px;
   font-size: 22px;
@@ -128,7 +140,7 @@ img {
   color: #333333;
 }
 
-/* Primary navigation bar */
+/* 4. 顶部主导航栏（Homepage / Publications / Projects & Patents / Teaching） */
 .site-nav {
   list-style: none;
   margin: 0;
@@ -159,18 +171,19 @@ img {
   border-radius: 3px 3px 0 0;
 }
 
+/* 当前所在页面对应的导航标签（底部蓝色高亮条） */
 .site-nav a.active {
   color: #1a1a1a;
   font-weight: 700;
   border-bottom-color: #2b6cb0;
 }
 
-/* Content area */
+/* 5. 正文内容区留白 */
 .content {
   padding: 26px 8px 12px;
 }
 
-/* Quick links row (dashed underline, faithful to reference) */
+/* 6. 首页快捷链接栏（Google Scholar / NLP Agent，经典虚线下划线样式） */
 .link-container {
   display: flex;
   flex-wrap: wrap;
@@ -193,7 +206,7 @@ img {
   text-decoration: none;
 }
 
-/* Section subtitles / clean itemized lists */
+/* 7. 通用栏目小标题与条目列表（用于 projects.html、teaching.html 和首页各列表） */
 .section-heading {
   font-size: 19px;
   padding-bottom: 6px;
@@ -211,17 +224,19 @@ img {
   line-height: 1.65;
 }
 
+/* 列表中的加粗时间标签（如 2026: / Sep 2024 – Aug 2025.） */
 .item-meta {
   font-weight: 700;
   color: #333333;
 }
 
+/* 列表中的灰色辅助说明文字（如科研项目经费金额） */
 .item-note {
   color: #555555;
   font-size: 13.5px;
 }
 
-/* Publication page: topic filter buttons */
+/* 8. 论文页（publication.html）：顶部主题筛选按钮区 */
 .filter-section {
   margin-bottom: 20px;
 }
@@ -237,6 +252,7 @@ img {
   gap: 8px;
 }
 
+/* 单个主题筛选按钮默认样式 */
 .topic-btn {
   display: inline-block;
   padding: 6px 12px;
@@ -256,12 +272,14 @@ img {
   border-color: #adadad;
 }
 
+/* 当前选中的主题按钮（蓝底白字） */
 .topic-btn.active {
   color: #ffffff;
   background-color: #2b6cb0;
   border-color: #2b6cb0;
 }
 
+/* 当前显示论文数量提示与作者标记图例（# / *） */
 .pub-count {
   margin: 12px 0 0;
   font-size: 13px;
@@ -274,7 +292,7 @@ img {
   color: #666666;
 }
 
-/* Publication lists */
+/* 9. 论文页：分类标题（会议 / 期刊）、年份分组与单条论文排版 */
 .pub-category {
   margin-top: 26px;
 }
@@ -303,6 +321,7 @@ img {
   line-height: 1.62;
 }
 
+/* CCF / SCI / 中科院分区小徽章标签 */
 .pub-tier {
   display: inline-block;
   margin-left: 4px;
@@ -316,6 +335,7 @@ img {
   vertical-align: baseline;
 }
 
+/* 论文右侧 [Page] / [PDF] / [arXiv] / [DOI] / [Code] / [BIB] 链接组 */
 .pub-links {
   margin-left: 4px;
 }
@@ -327,6 +347,7 @@ img {
   white-space: nowrap;
 }
 
+/* 10. 内联 BibTeX 引用展开框（用于暂无外链的 2008 年中文论文） */
 .bib-toggle {
   padding: 0;
   border: none;
@@ -341,6 +362,7 @@ img {
   text-decoration: underline;
 }
 
+/* 引用框容器：white-space: normal 避免外层换行空格影响首行缩进 */
 .bibtex-box {
   display: none;
   position: relative;
@@ -356,6 +378,7 @@ img {
   white-space: normal;
 }
 
+/* BibTeX 代码正文：单独保留换行与等宽排版，确保每行左对齐 */
 .bibtex-box code {
   display: block;
   margin: 0;
@@ -367,10 +390,12 @@ img {
   word-break: break-word;
 }
 
+/* 点击 [BIB] 后 JS 会加上 .open 类使其显示 */
 .bibtex-box.open {
   display: block;
 }
 
+/* 引用框右上角 Copy 复制按钮 */
 .bib-copy-btn {
   position: absolute;
   top: 6px;
@@ -389,17 +414,19 @@ img {
   background-color: #eeeeee;
 }
 
+/* 通用隐藏类（JS 主题筛选时用来隐藏不匹配的论文、空年份与空分类） */
 .is-hidden {
   display: none !important;
 }
 
+/* 筛选结果为空时的提示文字 */
 .empty-notice {
   padding: 18px;
   color: #666666;
   font-style: italic;
 }
 
-/* Footer */
+/* 11. 底部页脚区 */
 .site-footer {
   margin-top: 34px;
   padding-top: 14px;
@@ -409,7 +436,7 @@ img {
   color: #777777;
 }
 
-/* Responsive layout */
+/* 12. 手机端响应式适配（屏幕宽度 ≤ 680px 时自动居中头像与导航、收紧边距） */
 @media (max-width: 680px) {
   body {
     padding: 0;
@@ -440,7 +467,7 @@ img {
   }
 }
 
-/* Print-friendly styles */
+/* 13. 打印 / 另存为 PDF 样式（隐藏导航栏、筛选按钮与复制按钮） */
 @media print {
   body {
     background-color: #ffffff;

@@ -1,15 +1,44 @@
 <!DOCTYPE html>
+<!--
+  ============================================================
+  文件：publication.html（学术论文页）
+  职责：展示会议论文与期刊论文列表，支持按主题标签实时筛选
+        以及跳转到论文官方/arXiv/DBLP/OpenReview 页面。
+  维护说明：
+    1. 顶部头像/姓名/邮箱和导航栏与其余 3 个 HTML 共用，改时需同步。
+    2. 新增论文：在对应分类与年份的 <ul class="pub-list"> 内插入 <li>：
+         <li data-topics="t1 t2">
+           作者列表. 年份. <em>论文标题.</em> 会议或期刊信息.
+           <span class="pub-tier">CCF A</span>
+           <span class="pub-links">
+             <a href="外链或 pub/papers/xxx.pdf" target="_blank" rel="noopener noreferrer">[PDF]</a>
+             <a href="论文详情页链接" target="_blank" rel="noopener noreferrer">[BIB]</a>
+           </span>
+         </li>
+    3. data-topics 对应上方按钮的 data-topic（t1 到 t6，多个用空格分隔）。
+    4. 新增年份：复制一整块 <div class="pub-year-group">...</div> 改 <h4> 即可，
+       无需修改 assets/publications.js。
+    5. 本地 PDF 建议放在 pub/papers/ 目录，文件名使用英文/数字/下划线。
+  ============================================================
+-->
 <html lang="en">
 <head>
+  <!-- 页面编码与手机端自适应视口设置 -->
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- 浏览器标签页标题 -->
   <title>Publications | Peng Jin</title>
+  <!-- 搜索引擎摘要描述 -->
   <meta name="description" content="Selected publications of Peng Jin.">
+  <!-- 引入全局统一样式表 -->
   <link rel="stylesheet" href="assets/style.css">
 </head>
 <body>
+  <!-- 全站居中白底主容器 -->
   <div class="page-container">
+    <!-- ==================== 顶部页眉区（4 个页面共用） ==================== -->
     <header class="site-header">
+      <!-- 右上角个人证件照与联系卡片（4 页同步维护） -->
       <div class="profile-row">
         <div class="profile-card">
           <img class="profile-photo" src="assets/avatar.jpg" alt="Portrait of Peng Jin">
@@ -19,6 +48,7 @@
         </div>
       </div>
 
+      <!-- 顶部主导航栏（当前页为 Publications） -->
       <nav aria-label="Primary navigation">
         <ul class="site-nav">
           <li><a href="index.html">Homepage</a></li>
@@ -29,7 +59,11 @@
       </nav>
     </header>
 
+    <!-- ==================== 论文正文区 ==================== -->
     <main class="content">
+      <!-- 模块 1：主题筛选按钮区（由 assets/publications.js 驱动）
+           如需新增主题：复制一行 <button> 并将 data-topic 设为新代号（如 t7），
+           然后在对应论文的 <li data-topics="..."> 中填入该代号即可 -->
       <section class="filter-section" aria-label="Filter publications by topic">
         <h3 class="filter-heading">By topics:</h3>
         <div class="topic-filters">
@@ -41,16 +75,20 @@
           <button type="button" class="topic-btn" data-topic="t5" aria-pressed="false">Text Classification</button>
           <button type="button" class="topic-btn" data-topic="t6" aria-pressed="false">Speech &amp; Other ML</button>
         </div>
+        <!-- JS 自动填充当前显示的论文数量 -->
         <p id="pub-count" class="pub-count"></p>
+        <!-- 作者标记说明：# 为共同一作，* 为通讯作者 -->
         <p class="pub-legend"><sup>#</sup> Equal contribution &nbsp;&middot;&nbsp; <sup>*</sup> Corresponding author</p>
       </section>
 
+      <!-- 当某个筛选条件没有匹配论文时，JS 会自动显示此提示 -->
       <p id="empty-notice" class="empty-notice is-hidden">No publications match the selected topic.</p>
 
-      <!-- Conference Proceedings (11 papers) -->
+      <!-- 模块 2：会议论文列表（Conference Proceedings，当前 11 篇，按年份从新到旧） -->
       <section class="pub-category">
         <h3>Conference Proceedings</h3>
 
+        <!-- 会议论文 2025 年分组 -->
         <div class="pub-year-group">
           <h4>2025</h4>
           <ul class="pub-list">
@@ -88,6 +126,7 @@
           </ul>
         </div>
 
+        <!-- 会议论文 2024 年分组 -->
         <div class="pub-year-group">
           <h4>2024</h4>
           <ul class="pub-list">
@@ -125,6 +164,7 @@
           </ul>
         </div>
 
+        <!-- 会议论文 2023 年分组 -->
         <div class="pub-year-group">
           <h4>2023</h4>
           <ul class="pub-list">
@@ -140,6 +180,7 @@
           </ul>
         </div>
 
+        <!-- 会议论文 2016 年分组 -->
         <div class="pub-year-group">
           <h4>2016</h4>
           <ul class="pub-list">
@@ -157,6 +198,7 @@
           </ul>
         </div>
 
+        <!-- 会议论文 2015 年分组 -->
         <div class="pub-year-group">
           <h4>2015</h4>
           <ul class="pub-list">
@@ -174,6 +216,7 @@
           </ul>
         </div>
 
+        <!-- 会议论文 2014 年分组 -->
         <div class="pub-year-group">
           <h4>2014</h4>
           <ul class="pub-list">
@@ -191,6 +234,7 @@
           </ul>
         </div>
 
+        <!-- 会议论文 2009 年分组 -->
         <div class="pub-year-group">
           <h4>2009</h4>
           <ul class="pub-list">
@@ -209,10 +253,11 @@
         </div>
       </section>
 
-      <!-- Journal Articles (12 papers) -->
+      <!-- 模块 3：期刊论文列表（Journal Articles，当前 12 篇，按年份从新到旧） -->
       <section class="pub-category">
         <h3>Journal Articles</h3>
 
+        <!-- 期刊论文 2025 年分组 -->
         <div class="pub-year-group">
           <h4>2025</h4>
           <ul class="pub-list">
@@ -249,6 +294,7 @@
           </ul>
         </div>
 
+        <!-- 期刊论文 2024 年分组 -->
         <div class="pub-year-group">
           <h4>2024</h4>
           <ul class="pub-list">
@@ -266,6 +312,7 @@
           </ul>
         </div>
 
+        <!-- 期刊论文 2022 年分组 -->
         <div class="pub-year-group">
           <h4>2022</h4>
           <ul class="pub-list">
@@ -284,6 +331,7 @@
           </ul>
         </div>
 
+        <!-- 期刊论文 2021 年分组 -->
         <div class="pub-year-group">
           <h4>2021</h4>
           <ul class="pub-list">
@@ -314,6 +362,7 @@
           </ul>
         </div>
 
+        <!-- 期刊论文 2018 年分组 -->
         <div class="pub-year-group">
           <h4>2018</h4>
           <ul class="pub-list">
@@ -332,6 +381,7 @@
           </ul>
         </div>
 
+        <!-- 期刊论文 2013 年分组 -->
         <div class="pub-year-group">
           <h4>2013</h4>
           <ul class="pub-list">
@@ -349,6 +399,7 @@
           </ul>
         </div>
 
+        <!-- 期刊论文 2012 年分组 -->
         <div class="pub-year-group">
           <h4>2012</h4>
           <ul class="pub-list">
@@ -365,6 +416,8 @@
           </ul>
         </div>
 
+        <!-- 期刊论文 2008 年分组（暂无可验证公开外链，因此保留原地展开与复制的 [BIB] 引用框；
+             若后续有新论文也需原地展开 [BIB]，请确保按钮的 aria-controls 与下方 div 的 id 唯一且一致） -->
         <div class="pub-year-group">
           <h4>2008</h4>
           <ul class="pub-list">
@@ -413,12 +466,14 @@
       </section>
     </main>
 
+    <!-- ==================== 底部页脚区 ==================== -->
     <footer class="site-footer">
       &copy; Peng Jin &middot; Leshan Normal University &middot; More on
       <a href="https://scholar.google.com/citations?user=Fbf-sk0AAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer">Google Scholar</a>
     </footer>
   </div>
 
+  <!-- 引入论文页交互脚本：负责主题筛选、自动隐藏空年份/空分类、统计论文数以及 [BIB] 原地展开复制 -->
   <script src="assets/publications.js"></script>
 </body>
 </html>

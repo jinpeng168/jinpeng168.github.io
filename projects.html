@@ -1,15 +1,31 @@
 <!DOCTYPE html>
+<!--
+  ============================================================
+  文件：projects.html（科研项目与授权专利页）
+  职责：展示主持的主要科研项目清单和已授权国家发明专利清单。
+  维护说明：
+    1. 顶部头像/姓名/邮箱和导航栏与其余 3 个 HTML 共用，改时需同步。
+    2. 新增项目或专利时，在对应 <ul> 内复制一个 <li> 修改即可。
+  ============================================================
+-->
 <html lang="en">
 <head>
+  <!-- 页面编码与手机端自适应视口设置 -->
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- 浏览器标签页标题 -->
   <title>Projects &amp; Patents | Peng Jin</title>
+  <!-- 搜索引擎摘要描述 -->
   <meta name="description" content="Research projects led and granted invention patents of Peng Jin.">
+  <!-- 引入全局统一样式表 -->
   <link rel="stylesheet" href="assets/style.css">
 </head>
 <body>
+  <!-- 全站居中白底主容器 -->
   <div class="page-container">
+    <!-- ==================== 顶部页眉区（4 个页面共用） ==================== -->
     <header class="site-header">
+      <!-- 右上角个人证件照与联系卡片（4 页同步维护） -->
       <div class="profile-row">
         <div class="profile-card">
           <img class="profile-photo" src="assets/avatar.jpg" alt="Portrait of Peng Jin">
@@ -19,6 +35,7 @@
         </div>
       </div>
 
+      <!-- 顶部主导航栏（当前页为 Projects & Patents） -->
       <nav aria-label="Primary navigation">
         <ul class="site-nav">
           <li><a href="index.html">Homepage</a></li>
@@ -29,7 +46,10 @@
       </nav>
     </header>
 
+    <!-- ==================== 项目与专利正文区 ==================== -->
     <main class="content">
+      <!-- 模块 1：主持主要科研项目（当前 11 项，按时间倒序排列）
+           结构：时间（.item-meta）+ 资助渠道/编号 + <em>项目名称</em> + 经费（.item-note，可选） -->
       <h3 class="section-heading">Major Research Projects Led</h3>
       <ul class="item-list">
         <li>
@@ -99,6 +119,9 @@
         </li>
       </ul>
 
+      <!-- 模块 2：已授权国家发明专利（去重后当前 8 条，按授权时间倒序排列）
+           结构：发明人 + <em>专利名称</em> + 专利号 + 授权日期。
+           待核实：上方 2022 年两条专利在原文档中共用 201910982544.5，且首页简介写 6 项，核对后直接在此修改即可 -->
       <h3 class="section-heading">Granted Invention Patents</h3>
       <ul class="item-list">
         <li>
@@ -144,6 +167,7 @@
       </ul>
     </main>
 
+    <!-- ==================== 底部页脚区 ==================== -->
     <footer class="site-footer">
       &copy; Peng Jin &middot; Leshan Normal University
     </footer>
